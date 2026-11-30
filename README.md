@@ -178,6 +178,22 @@ If you'd rather have it done for you, WilsonWorks offers two things:
 
 Setup help is $150 per seat; a one-job agent (a social media or sales assistant, say) starts at $250, a specialized agent (bookkeeping, for example) at $1,000, and anything else is priced to fit.
 
+## Optional: the Agent Org beta
+
+A beta you can try on top of the Workspace: the 18-seat CTO org plus a router that tells each chat
+which seat leads it and what to read and load first, from a numbered table of kinds of work (K001
+screen, K011 tests, K016 release, and so on). With the office running, each desk shows the seat that
+leads its chat. It lives in its own repo, [wilson-works/agent-org-beta](https://github.com/wilson-works/agent-org-beta),
+and is not part of the Workspace or its agent catalog. From your Hub folder:
+
+```
+git clone https://github.com/wilson-works/agent-org-beta.git 50-AI/agent-org-beta
+python 50-AI/agent-org-beta/install.py --project .
+```
+
+(`py -3` in place of `python` on Windows.) It shows its plan and changes nothing until you type yes.
+Its README says how to switch Jev and its guard, how to take it out, and how to send feedback.
+
 ## The guides
 
 1. [Install](guides/01-install.md): prerequisites, the one-line install, your first session in VS Code and in the desktop app.
